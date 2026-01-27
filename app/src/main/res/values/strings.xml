@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Basics C43 G Sun Wed</string>
+    <string name="email">Email : </string>
+    <string name="password">Password : </string>
+    <string name="login">Login</string>
+    <string name="enter_your_email_address">enter_your_email_address</string>
+    <string name="available_hotels">Available_Hotels</string>
+    <string name="end_of_hotels">End of hotels</string>
+    <string name="navigate_to_calculator_button">Navigate To Calculator screen</string>
+    <string name="navigate_to_hotels_screen">Navigate To hotels screen</string>
+    <string name="navigate_to_login_screen">Navigate To Login Screen</string>
+    <string name="player_1_x_wins">Player 1 (X) Wins!</string>
+    <string name="player_2_o_wins">Player 2 (O) Wins!</string>
+    <string name="draw">DRAW!</string>
+</resources>

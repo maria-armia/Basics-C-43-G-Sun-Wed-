@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Basics C43 G Sun Wed</string>
+    <string name="email">البريد الاكترونى : </string>
+    <string name="password">كلمة المرور</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="enter_your_email_address">ادخل بريدك الالكترونى</string>
+    <string name="available_hotels">الفنادق المتاحه</string>
+    <string name="navigate_to_calculator_button">Navigate To Calculator button</string>
+</resources>
