@@ -40,7 +40,7 @@ public class HomeActivity extends AppCompatActivity
             @Override
             public void onClick(View v)
             {
-                Toast.makeText(HomeActivity.this, "Navigate to Calculator Activity", Toast.LENGTH_SHORT).show();
+
                 startCalculatorActivity();
             }
         });
