@@ -61,5 +61,6 @@ public class HomeActivity extends AppCompatActivity
     {
         Intent intent = new Intent(this, CalculatorActivity.class); // for change from home page to another page
         startActivity(intent);
+        Log.e("Tag", "startCalculatorActivity : Navigate to calculator Activity");
     }
 }
